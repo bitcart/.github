@@ -148,6 +148,15 @@
   color: "999999"
   description: "Waiting on an external dependency"
 
+# Review
+- name: "review: plus"
+  color: "a6f4d2"
+  description: "Greptile reviews this PR at Plus tier (3 credits per review)"
+
+- name: "review: apex"
+  color: "28e99f"
+  description: "Greptile reviews this PR at Apex tier (10 credits per review)"
+
 # Special
 - name: "good first issue"
   color: "7057ff"
